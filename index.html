@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One Letter Off</title>
+<meta name="description" content="Every possible one-letter typo in a real gene, on one map. Pick one and watch what it does to the protein.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%2315203b'/><text x='16' y='23' font-family='monospace' font-size='20' font-weight='bold' text-anchor='middle' fill='%23fff'>A</text><path d='M5 20L27 11' stroke='%23ff6a4d' stroke-width='3'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&family=Spline+Sans+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1 aria-label="One Letter Off"><span aria-hidden="true">One Lett<span class="typo"><s>a</s><i>e</i></span>r Off</span></h1>
+  <p>Every possible one-letter typo in a real gene, on one map. Pick one and watch what it does.</p>
+</header>
+<main>
+  <nav aria-label="Genes"><div id="tabs"></div>
+    <form id="other"><label for="sym">Another gene</label><input id="sym" size="9" maxlength="15" placeholder="like PAH" autocomplete="off" autocapitalize="characters" spellcheck="false"><button>Load</button></form></nav>
+  <p id="msg" role="status"></p>
+  <p id="about"></p>
+  <div class="grid">
+    <section class="map" aria-labelledby="mapT">
+      <div class="top"><h2 id="mapT">The typo map</h2><label class="tick" id="seenBox"><input type="checkbox" id="seen"> Only ones reported in people</label></div>
+      <ul class="key" id="key"></ul>
+      <div class="scroll" id="scroll" tabindex="-1"><canvas id="map"></canvas></div>
+      <p class="how" id="how"></p>
+    </section>
+    <section class="panel" aria-label="The change you picked"><div id="edit"></div><div id="result" aria-live="polite"></div><div id="people"></div></section>
+    <section class="reader" aria-labelledby="readT">
+      <div class="top"><h2 id="readT">Watch it being read</h2><button type="button" class="quiet" id="again">Play again</button></div>
+      <div id="lanes"></div><div id="bars"></div>
+      <ul class="kinds" id="kinds"></ul>
+    </section>
+  </div>
+</main>
+<footer>
+  <p><b>For learning, not medical advice.</b> The map only shows what a typo does to the protein. A typo that changes nothing there can still matter, for example by changing how the gene is cut and joined. If you have a question about your own results, ask a doctor or genetic counsellor.</p>
+  <p>The start and stop signals are left out because they follow their own rules. Sequences come from <a href="https://rest.ensembl.org">Ensembl</a> and records from <a href="https://www.ncbi.nlm.nih.gov/clinvar/">ClinVar</a>. <a href="https://github.com/duariy/one-letter-off">Code</a></p>
+</footer>
+<script src="data/genes.js"></script><script src="gene.js"></script><script src="app.js"></script>
+</body>
+</html>
