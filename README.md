@@ -4,6 +4,10 @@ See what happens to a real gene when just one letter of its DNA is wrong.
 
 **[Try One Letter Off](https://duariy.github.io/one-letter-off/)**
 
+<img src="demo.gif" width="800" alt="Clicking typos on the HBB map, then opening GJB2 where one missing letter cuts the protein from 226 blocks to 12, then answering a quiz question.">
+
+*The recording is trimmed and partly sped up.*
+
 DNA is read three letters at a time and each three-letter word stands for one building block of a protein. If one letter is off then sometimes nothing changes. Sometimes one block gets swapped and sometimes the whole protein gets cut short. This site puts every possible typo on one map so you can see all of them at once.
 
 ## What you can do
